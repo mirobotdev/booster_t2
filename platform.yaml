@@ -1,0 +1,62 @@
+# Platform manifest read by ROKO.
+# Upstream commits below are updated by scripts/sync_upstream.sh.
+schema_version: 1
+
+platform:
+  id: booster_t2
+  vendor: Booster Robotics
+  model: T2
+  type: humanoid
+  maintainer: MiRobot Global Pty Ltd
+  roko_adapter: roko/          # MiRobot integration layer (in progress)
+
+environment:
+  os: ubuntu-22.04
+  arch: [x86_64, aarch64]
+  ros2_distro: humble
+  python_sdk: booster_robotics_sdk_python   # pip package
+  firmware: unknown                         # fill in the T2 firmware versions this set is tested with (teleop needs > 1.8.4)
+
+components:
+  - name: booster_robotics_sdk
+    role: control_sdk
+    path: upstream/booster_robotics_sdk
+    source: https://github.com/BoosterRobotics/booster_robotics_sdk
+    include: subtree
+    upstream_commit: b002d9ecd261edc9ed6f98e3da4320694b8a474c
+    license: Apache-2.0
+  - name: booster_robotics_sdk_ros2
+    role: ros2_interface
+    path: upstream/booster_robotics_sdk_ros2
+    source: https://github.com/BoosterRobotics/booster_robotics_sdk_ros2
+    include: submodule
+    upstream_commit: 5f9182e1a1b704f65e0065c83a3b6be2d066f3b3
+    license: NOASSERTION   # no licence declared upstream yet
+  - name: booster_assets
+    role: robot_description
+    path: upstream/booster_assets
+    source: https://github.com/BoosterRobotics/booster_assets
+    include: submodule
+    upstream_commit: 12a97516f57469078707afb587a5f84c1cb110d1
+    license: BSD-3-Clause
+  - name: booster_teleop
+    role: teleoperation
+    path: upstream/booster_teleop
+    source: https://github.com/BoosterRobotics/booster_teleop
+    include: submodule
+    upstream_commit: 9e08fef81528b629dae545ea4a87a791dcbb7ea6
+    license: Apache-2.0
+  - name: booster_train
+    role: rl_training
+    path: upstream/booster_train
+    source: https://github.com/BoosterRobotics/booster_train
+    include: subtree
+    upstream_commit: 83037fde138c49cd8d6459a4b592538e6e979ffb
+    license: Apache-2.0
+  - name: booster_deploy
+    role: policy_deployment
+    path: upstream/booster_deploy
+    source: https://github.com/BoosterRobotics/booster_deploy
+    include: subtree
+    upstream_commit: 7bb1462e2ac742eba5c01659b815e2e99fbe617f
+    license: Apache-2.0

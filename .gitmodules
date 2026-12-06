@@ -1,0 +1,9 @@
+[submodule "upstream/booster_teleop"]
+	path = upstream/booster_teleop
+	url = https://github.com/BoosterRobotics/booster_teleop
+[submodule "upstream/booster_assets"]
+	path = upstream/booster_assets
+	url = https://github.com/BoosterRobotics/booster_assets
+[submodule "upstream/booster_robotics_sdk_ros2"]
+	path = upstream/booster_robotics_sdk_ros2
+	url = https://github.com/BoosterRobotics/booster_robotics_sdk_ros2
