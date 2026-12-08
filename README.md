@@ -27,7 +27,7 @@ git submodule update --init --recursive
 | `upstream/booster_deploy` | [BoosterRobotics/booster_deploy](https://github.com/BoosterRobotics/booster_deploy) | Run the same policy code in simulation and on the real robot | Apache-2.0 | Copied (subtree) |
 | `upstream/booster_teleop` | [BoosterRobotics/booster_teleop](https://github.com/BoosterRobotics/booster_teleop) | Whole-body T2 teleoperation with PICO or a Noitom motion-capture suit | Apache-2.0 (bundles third-party VR/mocap libraries) | Linked (submodule; ~430 MB) |
 | `upstream/booster_assets` | [BoosterRobotics/booster_assets](https://github.com/BoosterRobotics/booster_assets) | Robot descriptions (URDF/MJCF, meshes) and motion data | BSD-3-Clause | Linked (submodule; ~320 MB) |
-| `upstream/booster_robotics_sdk_ros2` | [BoosterRobotics/booster_robotics_sdk_ros2](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2) | ROS 2 messages and services for robot control | Not yet declared upstream | Linked only (submodule) |
+| `upstream/booster_robotics_sdk_ros2` | [BoosterRobotics/booster_robotics_sdk_ros2](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2) | ROS 2 messages and services for robot control | Apache-2.0 | Copied (subtree) |
 | `roko/` | — | MiRobot's ROKO integration for T2 | Apache-2.0 | MiRobot code |
 
 `platform.yaml` is the machine-readable version of this table that ROKO reads.

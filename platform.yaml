@@ -29,9 +29,9 @@ components:
     role: ros2_interface
     path: upstream/booster_robotics_sdk_ros2
     source: https://github.com/BoosterRobotics/booster_robotics_sdk_ros2
-    include: submodule
-    upstream_commit: 5f9182e1a1b704f65e0065c83a3b6be2d066f3b3
-    license: NOASSERTION   # no licence declared upstream yet
+    include: subtree
+    upstream_commit: 7a46e11cc7e47544b6967e8d3406ae40b1d19f3e
+    license: Apache-2.0
   - name: booster_assets
     role: robot_description
     path: upstream/booster_assets

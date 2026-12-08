@@ -13,8 +13,8 @@ if ! git diff-index --quiet HEAD --; then
 fi
 
 BRANCH=main
-SUBTREES=(booster_robotics_sdk booster_train booster_deploy)
-SUBMODULES=(booster_teleop booster_assets booster_robotics_sdk_ros2)
+SUBTREES=(booster_robotics_sdk booster_train booster_deploy booster_robotics_sdk_ros2)
+SUBMODULES=(booster_teleop booster_assets)
 
 set_commit() {  # name sha -> update upstream_commit for that component in platform.yaml
   python3 - "$1" "$2" <<'PY'
