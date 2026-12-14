@@ -44,7 +44,7 @@ components:
     path: upstream/booster_teleop
     source: https://github.com/BoosterRobotics/booster_teleop
     include: submodule
-    upstream_commit: 9e08fef81528b629dae545ea4a87a791dcbb7ea6
+    upstream_commit: 888a10f3f7d97b6f973742a4346f77e9f083e49b
     license: Apache-2.0
   - name: booster_train
     role: rl_training
